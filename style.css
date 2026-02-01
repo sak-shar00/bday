@@ -473,3 +473,114 @@ body {
     font-size: 1rem;
   }
 }
+.her-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.her-header h1 {
+  font-size: 2.5rem;
+  color: #ff4d6d;
+  margin-bottom: 10px;
+}
+
+.her-header p {
+  font-size: 1.2rem;
+  color: #c9184a;
+  margin-bottom: 40px;
+}
+
+.her-gallery {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap; /* small screens me wrap ho jaye */
+}
+
+.photo-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 250px;
+}
+
+.photo-block img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+  margin-bottom: 10px;
+}
+
+.celebrate-btn {
+  margin-top: 30px;
+  background: linear-gradient(135deg, #6a5acd, #ff4d6d);
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  font-size: 1rem;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.celebrate-btn:hover {
+  transform: scale(1.1);
+}
+.her-gallery {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.photo-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 250px;
+}
+
+.photo-block img {
+  width: 250px;          /* fixed width */
+  height: 350px;         /* fixed height */
+  object-fit: cover;     /* crop if needed */
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+  margin-bottom: 10px;
+  transition: transform 0.3s, border 0.3s;
+  border: 5px solid transparent;
+}
+
+/* Hover effect: zoom + animated border */
+.photo-block img:hover {
+  transform: scale(1.05);
+  border: 5px solid #ff4d6d;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.35);
+}
+/* Body scrollable */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #fff0f5; /* ya jo color chahiye */
+  overflow-y: auto; /* vertical scroll enabled */
+}
+
+/* Container */
+.her-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Gallery vertical scroll (if needed) */
+.her-gallery {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap; /* small screens me wrap ho jaye */
+  margin-bottom: 50px;
+}
