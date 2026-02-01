@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>🎉 Happy Birthday Rishika! 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="final-card">
+  <h1>🎉 Happy Birthday Rishika! 💖</h1>
+  <p class="message">
+    You are the sparkle in our lives ✨  
+    May your year ahead be full of laughter, love, and amazing memories!
+  </p>
+  <button class="celebrate-btn" onclick="startCelebration()">Celebrate 🎈</button>
+</div>
+
+<!-- Canvas for Confetti -->
+<canvas id="confetti-canvas"></canvas>
+
+<!-- Cake & Balloons -->
+<img src="https://static-assets-prod.fnp.com/images/pr/m/v20250901173952/eggless-black-forest-bento-birthday-cake.jpg" id="cake" alt="Cake 🎂">
+<img src="https://static.vecteezy.com/system/resources/thumbnails/011/236/429/small/luxury-birthday-decoration-balloons-png.png" class="balloon" style="left:10%">
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<script src="script.js"></script>
+<script>
+function startCelebration() {
+  // Show cake
+  document.getElementById('cake').style.display = 'block';
+  // Show balloons
+  const balloons = document.querySelectorAll('.balloon');
+  balloons.forEach(b => {
+    b.style.display = 'block';
+    b.classList.add('float');
+  });
+
+  // Start confetti
+  var duration = 7 * 1000;
+  var end = Date.now() + duration;
+
+  (function frame() {
+    confetti({
+      particleCount: 6,
+      angle: 60,
+      spread: 55,
+      origin: { x: 0 }
+    });
+    confetti({
+      particleCount: 6,
+      angle: 120,
+      spread: 55,
+      origin: { x: 1 }
+    });
+
+    if (Date.now() < end) {
+      requestAnimationFrame(frame);
+    }
+  })();
+}
+</script>
+
+</body>
+</html>
